@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>DigiLit Training | Small steps. Big digital confidence.</title>
+    <title>DigiLit Training | Online safety lessons for older adults and new internet users</title>
+    <meta name="description" content="Free, plain-language online safety lessons for older adults and new internet users in the Philippines.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
     <link rel="stylesheet" href="styles.css">
@@ -12,114 +13,262 @@
   <body>
     <a class="skip" href="#main">Skip to main content</a>
 
-    <!-- Navigation Bar and Dropdown Links -->
+    <!-- Header: logo, main menu with dropdowns, start button (same on every page) -->
     <header>
       <div class="wrap bar">
         <a class="brand" href="index.html">
           <span class="logo" aria-hidden="true">&#128214;</span>
           <span>DigiLit<small>TRAINING</small></span>
         </a>
-        <nav aria-label="Main">
+        <nav id="site-nav" aria-label="Main">
           <ul class="menu">
             <li>
-              <a href="index.html" class = "Nav">Home</a>
+              <a href="index.html" aria-current="page">Home</a>
+            </li>
+            <li>
+              <a href="lessons.html">Lessons</a>
               <ul class="sub">
-                <li><a href="index.html" class="Nav">Back to Home Page</a></li>
+                <li><a href="lessons.html">All lessons</a></li>
+                <li><a href="misinformation.html">Spot misinformation</a></li>
+                <li><a href="privacy.html">Protect your privacy</a></li>
+                <li><a href="scams.html">Avoid scams</a></li>
+                <li><a href="browsing.html">Browse safely</a></li>
               </ul>
             </li>
             <li>
-              <a href="courses.html" class="Nav">Courses</a>
+              <a href="practice.html">Practice</a>
+            </li>
+            <li>
+              <a href="how-it-works.html">How it works</a>
               <ul class="sub">
-                <li><a href="index.html">Getting started</a></li>
-                <li><a href="courses.html">Everyday life</a></li>
-                <li><a href="courses.html">Work &amp; opportunity</a></li>
+                <li><a href="how-it-works.html">How it works</a></li>
+                <li><a href="why.html">Why this matters</a></li>
+                <li><a href="faq.html">Questions and answers</a></li>
               </ul>
             </li>
             <li>
-              <a href="start.html" class="Nav">How it works</a>
+              <a href="resources.html">Resources</a>
               <ul class="sub">
-                <li><a href="start.html">Find your starting point</a></li>
-                <li><a href="courses.html">Try a free lesson</a></li>
-                <li><a href="faq.html">Celebrate your progress</a></li>
+                <li><a href="resources.html">Cheat sheets and links</a></li>
+                <li><a href="glossary.html">Glossary</a></li>
+                <li><a href="references.html">References</a></li>
               </ul>
             </li>
             <li>
-              <a href="support.html" class="Nav">Support</a>
+              <a href="help.html">Help</a>
               <ul class="sub">
-                <li><a href="support.html">Help &amp; Support</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="faq.html" class="Nav">Resources</a>
-              <ul class="sub">
-                <li><a href="faq.html">FAQ</a></li>
-                <li><a href="support.html">Accessibility</a></li>
+                <li><a href="help.html">Help and contact</a></li>
+                <li><a href="accessibility.html">Accessibility</a></li>
               </ul>
             </li>
           </ul>
         </nav>
+        <!-- Small screens: the same menu folds into a details element (opens without JavaScript) -->
+        <details class="mobile-nav">
+          <summary>Menu</summary>
+          <nav aria-label="Main menu for small screens">
+            <ul class="menu">
+              <li>
+                <a href="index.html" aria-current="page">Home</a>
+              </li>
+              <li>
+                <a href="lessons.html">Lessons</a>
+                <ul class="sub">
+                  <li><a href="lessons.html">All lessons</a></li>
+                  <li><a href="misinformation.html">Spot misinformation</a></li>
+                  <li><a href="privacy.html">Protect your privacy</a></li>
+                  <li><a href="scams.html">Avoid scams</a></li>
+                  <li><a href="browsing.html">Browse safely</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="practice.html">Practice</a>
+              </li>
+              <li>
+                <a href="how-it-works.html">How it works</a>
+                <ul class="sub">
+                  <li><a href="how-it-works.html">How it works</a></li>
+                  <li><a href="why.html">Why this matters</a></li>
+                  <li><a href="faq.html">Questions and answers</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="resources.html">Resources</a>
+                <ul class="sub">
+                  <li><a href="resources.html">Cheat sheets and links</a></li>
+                  <li><a href="glossary.html">Glossary</a></li>
+                  <li><a href="references.html">References</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="help.html">Help</a>
+                <ul class="sub">
+                  <li><a href="help.html">Help and contact</a></li>
+                  <li><a href="accessibility.html">Accessibility</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </details>
         <div class="acct">
-          <a href="sign_in.html">Sign in</a>
-          <a class="btn" href="start.html">Get started for free!</a>
+          <a class="btn" href="lessons.html">Start learning</a>
         </div>
       </div>
     </header>
 
     <main id="main">
-      <!-- Hero: headline, call to action, photo -->
-      <section class="hero" id="top" aria-labelledby="hero-title">
+      <!-- Hero: what this site is, who it is for, first step -->
+      <section class="hero" aria-labelledby="hero-title">
         <div class="wrap">
           <div>
-            <p class="eyebrow">Your next chapter starts here</p>
-            <h1 id="hero-title">Small steps. Big digital <span>confidence.</span></h1>
+            <p class="eyebrow">For older adults and new internet users</p>
+            <h1 id="hero-title">Online safety,<br>made simple<br><span>for every Filipino.</span></h1>
             <p>
-              Build the everyday digital skills to feel more independent, connected, and ready for
-              what's next. No experience needed. Just you, at your own pace.
+              Four free lessons on fake news, privacy, scams and safe browsing. Each one takes about
+              20 minutes, and you never need an account.
             </p>
             <div class="actions">
-              <a class="btn lime" href="start.html">Find my starting point &rarr;</a>
+              <a class="btn light" href="misinformation.html">Start lesson 1</a>
+              <a class="link" href="lessons.html">See all lessons</a>
             </div>
-            <small>&#10003; Free to start &nbsp;&bull;&nbsp; Built for absolute beginners</small>
+            <small>&#10003; Plain, simple words &nbsp;&bull;&nbsp; &#10003; Learn at your own pace</small>
           </div>
-          <div class="photo" role="img" aria-label="Two women smiling as they use a laptop together">
+          <div class="photo">
+            <img src="images/people-laptop.jpg" alt="Filipino adults at a café table, one explaining something while another holds up her phone" width="1280" height="853" fetchpriority="high">
+            <p class="badge">4 short lessons<small>Free, with no sign-up</small></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats: three sourced figures -->
+      <section class="stats" aria-labelledby="stats-title">
+        <div class="wrap">
+          <div>
+            <h2 id="stats-title">Why it matters</h2>
+            <p>Most Filipinos are online now, and scammers are too.</p>
+          </div>
+          <div class="stat">
+            <strong>78.2%</strong>
+            <span>of Filipinos aged 15 to 64 used the internet in mid-2024 (<a class="link" href="https://newsbytes.ph/2026/06/23/psa-internet-use-reaches-57-9-million-filipinos-in-2024/" target="_blank" rel="noopener">PSA survey</a>)</span>
+          </div>
+          <div class="stat">
+            <strong>18,633</strong>
+            <span>cybercrime complaints reached the government in 2025 (<a class="link" href="https://www.gmanetwork.com/news/topstories/nation/973804/consumer-fraud-topped-cybercrime-complaints-in-2025-cicc/story" target="_blank" rel="noopener">CICC, via GMA News</a>)</span>
+          </div>
+          <div class="stat">
+            <strong>1326</strong>
+            <span>is the free government anti-scam hotline, open 24/7 (<a class="link" href="https://www.abs-cbn.com/business/2024/11/10/cicc-report-scams-to-government-instead-of-ranting-on-social-media-951" target="_blank" rel="noopener">ABS-CBN News</a>)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Four learning paths: one card per lesson -->
+      <section aria-labelledby="paths-title">
+        <div class="wrap">
+          <div class="head">
+            <div>
+              <p class="eyebrow">Four learning paths</p>
+              <h2 id="paths-title">Pick the lesson you need most</h2>
+            </div>
+            <p>You can take them in order or start with the one that worries you most.</p>
+          </div>
+          <div class="cards four">
+            <a class="card" href="misinformation.html">
+              <span class="ico c-blue" aria-hidden="true">&#128240;</span>
+              <h3>Spot misinformation</h3>
+              <p>Check a news post or forwarded message before you believe or share it.</p>
+              <p class="facts">Lesson 1 &middot; 20 minutes</p>
+            </a>
+            <a class="card" href="privacy.html">
+              <span class="ico c-teal" aria-hidden="true">&#128274;</span>
+              <h3>Protect your privacy</h3>
+              <p>Make strong passwords and keep your OTP, MPIN and personal details to yourself.</p>
+              <p class="facts">Lesson 2 &middot; 20 minutes</p>
+            </a>
+            <a class="card" href="scams.html">
+              <span class="ico c-amber" aria-hidden="true">&#128241;</span>
+              <h3>Avoid scams</h3>
+              <p>Recognize fake prize, delivery and GCash texts, and know what to do next.</p>
+              <p class="facts">Lesson 3 &middot; 25 minutes</p>
+            </a>
+            <a class="card" href="browsing.html">
+              <span class="ico c-cream" aria-hidden="true">&#127760;</span>
+              <h3>Browse safely</h3>
+              <p>Find your way around a website and tell a real page from a fake one.</p>
+              <p class="facts">Lesson 4 &middot; 15 minutes</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Practice and printable guides -->
+      <section class="alt" aria-labelledby="extra-title">
+        <div class="wrap">
+          <div class="head">
+            <div>
+              <p class="eyebrow">After a lesson</p>
+              <h2 id="extra-title">Practice, then keep a copy</h2>
+            </div>
+            <p>Try what you learned on real-looking messages, and print a guide to keep by your phone.</p>
+          </div>
+          <div class="cards two">
+            <a class="card" href="practice.html">
+              <span class="ico c-amber" aria-hidden="true">&#128269;</span>
+              <h3>Scam spotter</h3>
+              <p>Read sample texts and messages and decide: safe or scam? Then check the answer and the reason behind it.</p>
+            </a>
+            <a class="card" href="resources.html">
+              <span class="ico c-teal" aria-hidden="true">&#128424;</span>
+              <h3>Printable guides</h3>
+              <p>One-page cheat sheets you can print, plus links to trusted Philippine help lines and websites.</p>
+            </a>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- Footer (Universal in all pages) -->
+    <!-- Footer (same on every page; the credits line lists this page's media) -->
     <footer>
       <div class="wrap">
         <div class="cols">
           <div class="brand-col">
             <a class="brand" href="index.html">
               <span class="logo" aria-hidden="true">&#128214;</span>
-              <span>DigiLit<small style="color:#c4cde0">TRAINING</small></span>
+              <span>DigiLit<small>TRAINING</small></span>
             </a>
-            <p style="margin:16px 0;max-width:17rem">
-              A more connected world starts with a little confidence. Digital skills for everyone,
-              one step at a time.
+            <p>
+              Free online safety lessons for older adults and new internet users in the
+              Philippines, one small step at a time.
             </p>
           </div>
-          <nav aria-label="Learn with us">
-            <h3>Learn with us</h3>
+          <nav aria-label="Learn">
+            <h2>Learn</h2>
             <ul>
-              <li><a href="courses.html">Explore courses</a></li>
-              <li><a href="start.html">Find my starting point</a></li>
+              <li><a href="lessons.html">All lessons</a></li>
+              <li><a href="practice.html">Scam spotter</a></li>
+              <li><a href="how-it-works.html">How it works</a></li>
             </ul>
           </nav>
-          <nav aria-label="Here to help">
-            <h3>Here to help</h3>
+          <nav aria-label="Get help">
+            <h2>Get help</h2>
             <ul>
-              <li><a href="support.html">Help &amp; Support</a></li>
-              <li><a href="faq.html">Learning resources</a></li>
-              <li><a href="support.html">Accessibility</a></li>
-              <li><a href="support.html">Contact us</a></li>
+              <li><a href="help.html">Help and contact</a></li>
+              <li><a href="faq.html">Questions and answers</a></li>
+              <li><a href="glossary.html">Glossary</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="About this site">
+            <h2>About</h2>
+            <ul>
+              <li><a href="why.html">Why this matters</a></li>
+              <li><a href="accessibility.html">Accessibility</a></li>
+              <li><a href="references.html">References</a></li>
             </ul>
           </nav>
         </div>
         <div class="legal">
           <p>&copy; 2026 Luc Linus C. Laguipo | HUMCOM1 Final Project</p>
+          <p class="credits">Photos and videos: <a href="https://commons.wikimedia.org/wiki/File:WikiGap_Philippines_2024_08.jpg">Daragang Nagueña</a> (CC BY 4.0). Full list on the <a href="references.html">References</a> page.</p>
         </div>
       </div>
     </footer>

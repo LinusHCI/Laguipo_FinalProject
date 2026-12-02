@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>FAQ | DigiLit Training</title>
+    <title>Frequently Asked Questions | DigiLit Training</title>
+    <meta name="description" content="Free, plain-language online safety lessons for older adults and new internet users in the Philippines.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
     <link rel="stylesheet" href="styles.css">
@@ -12,137 +13,250 @@
   <body>
     <a class="skip" href="#main">Skip to main content</a>
 
-    <!-- Navigation Bar and Dropdown Links -->
+    <!-- Header: logo, main menu with dropdowns, start button (same on every page) -->
     <header>
       <div class="wrap bar">
         <a class="brand" href="index.html">
           <span class="logo" aria-hidden="true">&#128214;</span>
           <span>DigiLit<small>TRAINING</small></span>
         </a>
-        <nav aria-label="Main">
+        <nav id="site-nav" aria-label="Main">
           <ul class="menu">
             <li>
-              <a href="index.html" class = "Nav">Home</a>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="lessons.html">Lessons</a>
               <ul class="sub">
-                <li><a href="index.html" class="Nav">Back to Home Page</a></li>
+                <li><a href="lessons.html">All lessons</a></li>
+                <li><a href="misinformation.html">Spot misinformation</a></li>
+                <li><a href="privacy.html">Protect your privacy</a></li>
+                <li><a href="scams.html">Avoid scams</a></li>
+                <li><a href="browsing.html">Browse safely</a></li>
               </ul>
             </li>
             <li>
-              <a href="courses.html" class="Nav">Courses</a>
+              <a href="practice.html">Practice</a>
+            </li>
+            <li>
+              <a href="how-it-works.html">How it works</a>
               <ul class="sub">
-                <li><a href="index.html">Getting started</a></li>
-                <li><a href="courses.html">Everyday life</a></li>
-                <li><a href="courses.html">Work &amp; opportunity</a></li>
+                <li><a href="how-it-works.html">How it works</a></li>
+                <li><a href="why.html">Why this matters</a></li>
+                <li><a href="faq.html">Questions and answers</a></li>
               </ul>
             </li>
             <li>
-              <a href="start.html" class="Nav">How it works</a>
+              <a href="resources.html">Resources</a>
               <ul class="sub">
-                <li><a href="start.html">Find your starting point</a></li>
-                <li><a href="courses.html">Try a free lesson</a></li>
-                <li><a href="faq.html">Celebrate your progress</a></li>
+                <li><a href="resources.html">Cheat sheets and links</a></li>
+                <li><a href="glossary.html">Glossary</a></li>
+                <li><a href="references.html">References</a></li>
               </ul>
             </li>
             <li>
-              <a href="support.html" class="Nav">Support</a>
+              <a href="help.html">Help</a>
               <ul class="sub">
-                <li><a href="support.html">Help &amp; Support</a></li>
-              </ul>
-            </li>
-            <li>
-              <a href="faq.html" class="Nav">Resources</a>
-              <ul class="sub">
-                <li><a href="faq.html">FAQ</a></li>
-                <li><a href="support.html">Accessibility</a></li>
+                <li><a href="help.html">Help and contact</a></li>
+                <li><a href="accessibility.html">Accessibility</a></li>
               </ul>
             </li>
           </ul>
         </nav>
+        <!-- Small screens: the same menu folds into a details element (opens without JavaScript) -->
+        <details class="mobile-nav">
+          <summary>Menu</summary>
+          <nav aria-label="Main menu for small screens">
+            <ul class="menu">
+              <li>
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <a href="lessons.html">Lessons</a>
+                <ul class="sub">
+                  <li><a href="lessons.html">All lessons</a></li>
+                  <li><a href="misinformation.html">Spot misinformation</a></li>
+                  <li><a href="privacy.html">Protect your privacy</a></li>
+                  <li><a href="scams.html">Avoid scams</a></li>
+                  <li><a href="browsing.html">Browse safely</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="practice.html">Practice</a>
+              </li>
+              <li>
+                <a href="how-it-works.html">How it works</a>
+                <ul class="sub">
+                  <li><a href="how-it-works.html">How it works</a></li>
+                  <li><a href="why.html">Why this matters</a></li>
+                  <li><a href="faq.html">Questions and answers</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="resources.html">Resources</a>
+                <ul class="sub">
+                  <li><a href="resources.html">Cheat sheets and links</a></li>
+                  <li><a href="glossary.html">Glossary</a></li>
+                  <li><a href="references.html">References</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="help.html">Help</a>
+                <ul class="sub">
+                  <li><a href="help.html">Help and contact</a></li>
+                  <li><a href="accessibility.html">Accessibility</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </details>
         <div class="acct">
-          <a href="sign_in.html">Sign in</a>
-          <a class="btn" href="start.html">Get started for free!</a>
+          <a class="btn" href="lessons.html">Start learning</a>
         </div>
       </div>
     </header>
 
     <main id="main">
-      <!-- FAQ: details/summary opens and closes without JavaScript -->
-      <section class="faq" id="faq" aria-labelledby="faq-title">
+      <section class="page-head" aria-labelledby="page-title">
+        <div class="wrap">
+          <p class="eyebrow">Questions and answers</p>
+          <h1 id="page-title">Frequently asked questions</h1>
+          <p>
+            Short answers to the questions people ask most before they start, and what to do if
+            something has already gone wrong.
+          </p>
+        </div>
+      </section>
+
+      <!-- FAQ: details/summary opens and closes without any script -->
+      <section class="faq" aria-labelledby="faq-title">
         <div class="wrap">
           <div>
-            <p class="eyebrow">A little clarity before you begin</p>
-            <h2 id="faq-title">Good questions. Simple answers.</h2>
-            <p>
-              Starting something new can bring a few questions. Let&rsquo;s put your mind at ease.
-            </p>
-            <a class="link" href="support.html">Still curious? Talk to us &rarr;</a>
+            <p class="eyebrow">Before you begin</p>
+            <h2 id="faq-title">Good questions, simple answers</h2>
+            <p>Tap or click a question to open its answer. Tap it again to close it.</p>
+            <p><a class="link" href="help.html">Go to help and contact</a></p>
           </div>
           <div>
             <details open>
-              <summary>Do I need any experience to get started?</summary>
+              <summary>Do I need any experience?</summary>
               <p>
-                Not at all. We start with the basics and explain things in plain language. Whether
-                you're turning on a computer for the first time or just need a confidence
-                boost, there's a place for you here.
+                No. The lessons are written for people who are new to the internet or nervous about
+                it. Each step uses plain words, and any harder word is explained in the
+                <a class="link" href="glossary.html">glossary</a>.
               </p>
             </details>
             <details>
-              <summary>Are the courses really free?</summary>
-              <p>Yes. Every course on this page is free to start and finish.</p>
+              <summary>Is it really free?</summary>
+              <p>
+                Yes. All four lessons, the scam spotter and the printable guides are free. This site
+                never asks you for money or for your bank or e-wallet details.
+              </p>
+            </details>
+            <details>
+              <summary>Do I need to make an account?</summary>
+              <p>
+                No. There is no account and no sign-in on this site. If a page that looks like ours
+                asks for a password or a code, it is not us. Close it.
+              </p>
             </details>
             <details>
               <summary>What device do I need?</summary>
-              <p>A computer, tablet, or smartphone with an internet connection is all you need.</p>
-            </details>
-            <details>
-              <summary>Can I learn in my own time?</summary>
-              <p>Yes. Lessons are bite-sized, and you can pause and pick up where you left off.</p>
-            </details>
-            <details>
-              <summary>Will I get a certificate?</summary>
-              <p>Yes. You'll earn a certificate to celebrate each course you complete.</p>
-            </details>
-            <details>
-              <summary>What if I need help during a lesson?</summary>
               <p>
-                Our support team is available Monday to Friday, 9am to 5pm, by email or a scheduled
-                call.
+                Any phone, tablet or computer that can open websites. To make the words bigger, press
+                Ctrl and the plus key on a computer, or spread two fingers on a phone screen.
+              </p>
+            </details>
+            <details>
+              <summary>How long does each lesson take?</summary>
+              <p>
+                Between 15 and 25 minutes. There are no timers, so you can stop at any step and come
+                back later.
+              </p>
+            </details>
+            <details>
+              <summary>Can I learn in Filipino?</summary>
+              <p>
+                For now, the lessons are in English, written with short sentences and simple words.
+                If English is hard for you, ask a family member or friend to read a lesson with you
+                and talk it through in Filipino or your own language.
+              </p>
+            </details>
+            <details>
+              <summary>What if I have already been scammed?</summary>
+              <p>Do these things right away:</p>
+              <ol class="steps">
+                <li><strong>Stop replying.</strong> Do not send any more money or codes.</li>
+                <li><strong>Call your bank or e-wallet</strong> (such as GCash or Maya) on the official hotline shown in its app, on its website or on the back of your card. Ask them to block your account or card.</li>
+                <li><strong>Call 1326</strong>, the free government anti-scam hotline. It is open 24 hours a day, every day (<a class="link" href="https://www.abs-cbn.com/business/2024/11/10/cicc-report-scams-to-government-instead-of-ranting-on-social-media-951" target="_blank" rel="noopener">ABS-CBN News</a>).</li>
+                <li><strong>Keep screenshots</strong> of the messages, phone numbers and receipts.</li>
+              </ol>
+              <p>
+                If your bank or e-wallet does not act on your complaint, you can report it to the
+                Bangko Sentral ng Pilipinas through its BSP Online Buddy chat
+                (<a class="link" href="https://www.bsp.gov.ph/Inclusive%20Finance/How-to-file-a-complaint-with-BSP-CAM-Sep2025.pdf" target="_blank" rel="noopener">BSP guide to filing a complaint, PDF</a>).
+                Be careful: anyone who asks for a fee to get your money back is a scammer, even if
+                they say they are from the government
+                (<a class="link" href="https://mb.com.ph/2026/07/31/public-warned-vs-fake-cicc-social-media-pages-asking-for-payments" target="_blank" rel="noopener">Manila Bulletin</a>).
+              </p>
+            </details>
+            <details>
+              <summary>How can I help a parent or grandparent?</summary>
+              <p>
+                Sit with them and go through one lesson together, slowly. Let them hold the phone or
+                use the mouse. Our <a class="link" href="help.html">guide for helping someone else</a>
+                has more tips.
+              </p>
+            </details>
+            <details>
+              <summary>Is this an official government website?</summary>
+              <p>
+                No. DigiLit Training is a student project made for a college course. It is not run by
+                the government, a bank or a telco. We link to official sources, and you can see them
+                all on the <a class="link" href="references.html">references page</a>.
               </p>
             </details>
           </div>
         </div>
       </section>
-
     </main>
 
-    <!-- Footer (Universal in all pages) -->
+    <!-- Footer (same on every page; the credits line lists this page's media) -->
     <footer>
       <div class="wrap">
         <div class="cols">
           <div class="brand-col">
             <a class="brand" href="index.html">
               <span class="logo" aria-hidden="true">&#128214;</span>
-              <span>Digital Literacy<small style="color:#c4cde0">TRAINING</small></span>
+              <span>DigiLit<small>TRAINING</small></span>
             </a>
-            <p style="margin:16px 0;max-width:17rem">
-              A more connected world starts with a little confidence. Digital skills for everyone,
-              one step at a time.
+            <p>
+              Free online safety lessons for older adults and new internet users in the
+              Philippines, one small step at a time.
             </p>
           </div>
-          <nav aria-label="Learn with us">
-            <h3>Learn with us</h3>
+          <nav aria-label="Learn">
+            <h2>Learn</h2>
             <ul>
-              <li><a href="courses.html">Explore courses</a></li>
-              <li><a href="start.html">Find my starting point</a></li>
+              <li><a href="lessons.html">All lessons</a></li>
+              <li><a href="practice.html">Scam spotter</a></li>
+              <li><a href="how-it-works.html">How it works</a></li>
             </ul>
           </nav>
-          <nav aria-label="Here to help">
-            <h3>Here to help</h3>
+          <nav aria-label="Get help">
+            <h2>Get help</h2>
             <ul>
-              <li><a href="support.html">Help &amp; Support</a></li>
-              <li><a href="faq.html">Learning resources</a></li>
-              <li><a href="support.html">Accessibility</a></li>
-              <li><a href="support.html">Contact us</a></li>
+              <li><a href="help.html">Help and contact</a></li>
+              <li><a href="faq.html">Questions and answers</a></li>
+              <li><a href="glossary.html">Glossary</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="About this site">
+            <h2>About</h2>
+            <ul>
+              <li><a href="why.html">Why this matters</a></li>
+              <li><a href="accessibility.html">Accessibility</a></li>
+              <li><a href="references.html">References</a></li>
             </ul>
           </nav>
         </div>
